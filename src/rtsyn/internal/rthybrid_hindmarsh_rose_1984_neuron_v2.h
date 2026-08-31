@@ -15,6 +15,9 @@
     #endif
 
     typedef struct rtsyn_rthybrid_hindmarsh_rose_1984_neuron_v2_instance_s {
+        double x0;
+        double y0;
+        double z0;
         double x;
 double y;
 double z;
